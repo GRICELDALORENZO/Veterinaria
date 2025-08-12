@@ -1,0 +1,21 @@
+<div class="cotainer">
+    <div class="card">
+        <div class="card-header">
+            <h4 class="card-title">LOGIN</h4>
+
+        </div>
+        <div class="card-body">
+            <label  for="nombre">Nombre:</label>
+            <input type="text" class="form-control" name="nombre" placeholder="NOMBRE" [(ngModel)]="nombre" >
+
+            <label  for="password">Contrasena:</label>
+            <input type="password" class="form-control"  name="password" placeholder="CONTRASEÑA" [(ngModel)]="password" >
+
+        </div>
+            <button class="btn btn-outline-success" type="button" (click)="login()">Iniciar sesion</button>
+           
+    </div>
+       
+    
+
+</div>

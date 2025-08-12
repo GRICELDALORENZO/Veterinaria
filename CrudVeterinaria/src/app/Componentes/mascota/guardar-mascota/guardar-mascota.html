@@ -1,0 +1,40 @@
+<div class="cotainer">
+    <div class="card">
+        <div class="card-header">
+            <h4 class="card-title">NUEVA MASCOTA</h4>
+
+        </div>
+        <div class="card-body">
+            <label for="idMascota" >ID MASCOTA</label>
+            <input type="number" class="form-control" name="idMascota" placeholder="ID AUTOMATICO" [(ngModel)]="mascota.idMascota" readonly>
+           
+            <label for="nombre">NOMBRE</label>
+            <input type="text" class="form-control" name="nombre" placeholder="Escribe nombre" [(ngModel)]="mascota.nombre">
+
+             <label for="raza">RAZA</label>
+            <input type="text" class="form-control" name="raza" placeholder="Escribe la raza" [(ngModel)]="mascota.raza">
+
+             <label for="edad">EDAD</label>
+            <input type="text" class="form-control" name="edad" placeholder="Escribe la edad" [(ngModel)]="mascota.edad">
+
+             <label for="razonCita">RAZON DE CITA</label>
+            <input type="text" class="form-control" name="razonCita" placeholder="Razon de la cita" [(ngModel)]="mascota.razonCita">
+
+             <label for="clienteId">CLIENTE ID</label>
+            <input type="text" class="form-control" name="clienteId" placeholder="Escribe el cliente ID" [(ngModel)]="mascota.clienteId">
+
+             <label for="responsableId">RESPONSABLE ID</label>
+            <input type="text" class="form-control" name="responsableId" placeholder="Escribe el responsable ID" [(ngModel)]="mascota.responsableId">
+
+             <label for="veterinariaId">VETERIANRIA ID</label>
+            <input type="text" class="form-control" name="veterinariaId" placeholder="Escribe la veterinaria Id" [(ngModel)]="mascota.veterinariaId">
+
+
+
+        </div>
+            <button class="btn btn-outline-success" type="button" (click)="guardar()">GUARDAR</button>
+            
+            
+    </div>
+
+</div>

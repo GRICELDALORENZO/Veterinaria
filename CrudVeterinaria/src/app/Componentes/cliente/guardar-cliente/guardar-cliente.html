@@ -1,0 +1,28 @@
+<div class="cotainer">
+    <div class="card">
+        <div class="card-header">
+            <h4 class="card-title">NUEVO CLEINTE</h4>
+
+        </div>
+        <div class="card-body">
+            <label for="idCliente" >ID CLIENTE</label>
+            <input type="number" class="form-control" name="idCliente" placeholder="ID AUTOMATICO" [(ngModel)]="cliente.idCliente" readonly>
+           
+            <label for="nombre">NOMBRE</label>
+            <input type="text" class="form-control" name="nombre" placeholder="Escribe nombre" [(ngModel)]="cliente.nombre">
+
+             <label for="direccion">DIRECCION</label>
+            <input type="text" class="form-control" name="direccion" placeholder="Escribe la direccion" [(ngModel)]="cliente.direccion">
+
+             <label for="contacto">CONTACTO</label>
+            <input type="text" class="form-control" name="contacto" placeholder="Escribe el contacto" [(ngModel)]="cliente.contacto">
+
+
+
+        </div>
+            <button class="btn btn-outline-success" type="button" (click)="guadar()">GUARDAR</button>
+            
+            
+    </div>
+
+</div>

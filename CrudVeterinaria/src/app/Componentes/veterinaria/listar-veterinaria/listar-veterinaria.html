@@ -1,0 +1,40 @@
+<div class="cotainer">
+    <div class="card">
+        <div class="card-header">
+            <h4 class="card-title">Lista de Veterinaria</h4>
+            <button type="button" class="btn btn-outline-secondary" (click)="nuevaV()">NUEVO</button>
+        </div>
+        <div class="card-body">
+            <table class="table table-hover">
+                <thead>
+                    <tr>  
+
+                        <th>ID VETRINARIA</th>
+                        <th>NOMBRE</th>
+                        <th>DIRECCION</th>
+                        <TH>TELEFONO</TH>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (vet of veterinaria; track vet.idVeterinaria){
+                    <tr>
+                        <td>{{vet.idVeterinaria}}</td>
+                        <td>{{vet.nombre}}</td>
+                        <td>{{vet.direccion}}</td>
+                        <td>{{vet.telefono}}</td>
+                        <td><button type="button" class="btn btn-outline-success" (click)="editarV(vet.idVeterinaria)">EDITAR</button></td>
+                        <td><button type="button" class="btn btn-outline-danger" (click)="eliminarV(vet)">ELIMINAR</button></td>
+                        <td><button type="button" class="btn btn-outline-warning" (click)="verMascotas(vet.idVeterinaria)">MASCOTAS</button></td>
+                        <td><button type="button" class="btn btn-outline-warning" (click)="verResponsale(vet.idVeterinaria)">RESPONSABLES</button></td>
+                    
+                    </tr>
+                    }
+                </tbody>
+            </table>
+
+
+            </div>
+
+        </div>
+
+    </div>

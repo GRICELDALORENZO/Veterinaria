@@ -1,0 +1,37 @@
+<div class="cotainer">
+    <div class="card">
+        <div class="card-header">
+            <h4 class="card-title">Lista de Clientes</h4>
+            <button type="button" class="btn btn-outline-secondary" (click)="guardarCliente()">NUEVO</button>
+        </div>
+        <div class="card-body">
+            <table class="table table-hover">
+                <thead>
+                    <tr> 
+                        <th>ID CLIENTE</th>
+                        <th>NOMBRE</th>
+                        <th>DIRECCION</th>
+                        <TH>CONTACTO</TH>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (clientes of cliente; track clientes.idCliente){
+                    <tr>
+                        <td>{{clientes.idCliente}}</td>
+                        <td>{{clientes.nombre}}</td>
+                        <td>{{clientes.direccion}}</td>
+                        <td>{{clientes.contacto}}</td>
+                        <td><button type="button" class="btn btn-outline-success" (click)="editarCliente(clientes.idCliente)">EDITAR</button></td>
+                        <td><button type="button" class="btn btn-outline-danger" (click)="eliminarCliente(clientes)">ELIMINAR</button></td>
+                        <td><button type="button" class="btn btn-outline-warning" (click)="verMascotas(clientes.idCliente)">MASCOTAS</button></td>
+                    </tr>
+                    }
+                </tbody>
+            </table>
+
+
+            </div>
+
+        </div>
+
+    </div>

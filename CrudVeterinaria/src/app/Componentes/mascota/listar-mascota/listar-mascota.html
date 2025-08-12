@@ -1,0 +1,45 @@
+<div class="cotainer">
+    <div class="card">
+        <div class="card-header">
+            <h4 class="card-title">Lista de Mascota</h4>
+            <button type="button" class="btn btn-outline-secondary" (click)="nuevaM()" >NUEVO</button>
+        </div>
+        <div class="card-body">
+            <table class="table table-hover">
+                <thead>
+                    <tr>  
+                        <th>ID MASCOTA</th>
+                        <th>NOMBRE</th>
+                        <th>RAZA</th>
+                        <TH>EDAD</TH>
+                        <TH>RAZON CITA</TH>
+                        <TH>CLIENTE ID</TH>
+                        <TH>RESPONSABLE ID</TH>
+                        <TH>VETERINARIA ID</TH>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (mas of mascota; track mas.idMascota){
+                    <tr>
+                        <td>{{mas.idMascota}}</td>
+                        <td>{{mas.nombre}}</td>
+                        <td>{{mas.raza}}</td>
+                        <td>{{mas.edad}}</td>
+                        <td>{{mas.razonCita}}</td>
+                        <td>{{mas.clienteId}}</td>
+                        <td>{{mas.responsableId}}</td>
+                        <td>{{mas.veterinariaId}}</td>
+                        <td><button type="button" class="btn btn-outline-success" (click)="editarM(mas.idMascota)">EDITAR</button></td>
+                        <td><button type="button" class="btn btn-outline-danger" (click)="eliminarM(mas)">ELIMINAR</button></td>
+                    
+                    </tr>
+                    }
+                </tbody>
+            </table>
+
+
+            </div>
+
+        </div>
+
+    </div>
